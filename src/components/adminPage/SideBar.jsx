@@ -19,7 +19,7 @@ const SideBar = ({ onMenuSelect, activeComponent }) => {
 
   const handleMenuClick = (item) => {
     if (item.name.toLowerCase() === "log out") {
-      setShowLogoutConfirm(true); // mở modal xác nhận
+      setShowLogoutConfirm(true);
     } else {
       if (onMenuSelect) onMenuSelect(item.name);
     }
